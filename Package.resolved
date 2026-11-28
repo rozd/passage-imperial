@@ -1,5 +1,5 @@
 {
-  "originHash" : "d4ad87e234f4ec3a5fc58e19244bde8a370bd2cdccadf85d70bcc99016b94ab2",
+  "originHash" : "b23bd49e7a395adb546ebf0a30740af67441a76f20916498b24142fd246ce804",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -87,8 +87,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/vapor-community/passage.git",
       "state" : {
-        "revision" : "d9daf5a9e362ca6192e773951991336ade73f119",
-        "version" : "0.7.17"
+        "revision" : "d438344a106e4bdada9883107e89f1f2900c45aa",
+        "version" : "0.7.18"
       }
     },
     {
